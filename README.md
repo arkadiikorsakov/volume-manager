@@ -29,4 +29,4 @@ npm run build
 - Переключатель в шапке: десятичная (×1000) / двоичная (×1024) система для единиц размера
 - После «Сохранить» — JSON payload рядом с формой
 
-Занятые имена в mock: `fast-storage`, `cold-disk`, `dark-pool` и др. (см. `src/api/mock.ts`).
+Занятые имена в mock: `fast-storage`, `cold-disk`, `dark-pool` и др. (см. `src/entities/volume/api/volumeApi.ts`).
